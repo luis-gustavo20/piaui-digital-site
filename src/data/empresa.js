@@ -40,7 +40,7 @@ export const empresa = {
       cargo: "CEO e Engenheiro de Software",
       foto: "/images/gustavo.png",
       alt: "Foto de gustavo",
-      descricao: "responsável pela liderança e gestão da Piauí Digital, atuando também no desenvolvimento de soluções tecnológicas. Como CEO, coordena projetos, organiza estratégias e busca novas oportunidades para o crescimento da empresa. Como engenheiro de software, trabalha na criação e desenvolvimento de sistemas modernos, eficientes e personalizados, transformando ideias em soluções digitais de qualidade."
+      descricao: "Responsável pela liderança e gestão da Piauí Digital, atuando também no desenvolvimento de soluções tecnológicas. Como CEO, coordena projetos, organiza estratégias e busca novas oportunidades para o crescimento da empresa. Como engenheiro de software, trabalha na criação e desenvolvimento de sistemas modernos, eficientes e personalizados, transformando ideias em soluções digitais de qualidade."
     },
     {
       nome: "João Victor dos Santos ",
