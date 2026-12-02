@@ -27,7 +27,7 @@ export const empresa = {
     email: "contato@piauidigital.com.br",
     telefone: "(86) 9998-1533",
     endereco: {
-      logradouro: "Rua: Cícero Medeiros 925",
+      logradouro: "Rua Cícero Medeiros 925",
       complemento: "Galpão",
       bairro: "Prado",
       cidadeEstado: "Piripiri, PI",
